@@ -5,6 +5,8 @@
 
 简洁、开源的跨平台代理客户端，支持 Windows 与 Android。
 
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE) ![Flutter](https://img.shields.io/badge/Flutter-02569B) [![Release](https://img.shields.io/github/v/release/kurumiZafkiel12/Hotaru)](https://github.com/kurumiZafkiel12/Hotaru/releases)
+
 [**下载安装**](https://github.com/kurumiZafkiel12/Hotaru/releases/latest) · [更新记录](https://github.com/kurumiZafkiel12/Hotaru/releases) · [问题反馈](https://github.com/kurumiZafkiel12/Hotaru/issues) · [交流群](https://t.me/kurumizafkiel1) · [English](docs/README_en.md)
 </div>
 
